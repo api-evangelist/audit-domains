@@ -66,36 +66,49 @@
 
 audit.domains provides professional domain valuation and portfolio intelligence services. It offers sales‑calibrated appraisals, bulk appraisal, portfolio audit, domain analytics, and a certified accuracy model backed by a public methodology. Users can obtain single‑report certificates, explore market intelligence, and integrate the service via a documented API with OpenAPI specifications.
 
-**Areas:** Domain · Valuation · Analytics · Portfolio · API
+**Areas:** Domain · Valuation · Analytics · Portfolio · Domain Appraisal · Marketplace · Valuation Tools · Verifiable Certificates
 
 ## audit.domains on APIs.io
 
 Everything profiled for audit.domains is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/audit-domains/](https://apis.io/providers/audit-domains/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (6)
 
 - [audit.domains Account API](https://apis.io/apis/audit-domains/audit-domains-account-api/) — Key usage and allowance
 - [audit.domains Appraisals API](https://apis.io/apis/audit-domains/audit-domains-appraisals-api/) — Deterministic valuations and comparable sales for one domain
 - [audit.domains Bulk API](https://apis.io/apis/audit-domains/audit-domains-bulk-api/) — Multi-domain appraisal with reserve-then-settle metering
 - [audit.domains Machine API](https://apis.io/apis/audit-domains/audit-domains-machine-api/) — The machine API from audit.domains — 1 operation(s) for machine.
 - [audit.domains Sales API](https://apis.io/apis/audit-domains/audit-domains-sales-api/) — Recorded domain sales search
+- [audit.domains Domains API](https://apis.io/apis/audit-domains/audit-domains-domains-api/) — The Domains API from audit.domains, for domains.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [audit-domains-mcp.yml](https://apis.io/servers/audit-domains/audit-domains-mcp-yml/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Audit Domains Agentic Access](https://apis.io/agentic-access/audit-domains/audit-domains-agentic-access/)
+- [audit.domains Agentic Access](https://apis.io/agentic-access/audit-domains/audit-domains-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
+- [AgentPurchase](https://apis.io/schemas/audit-domains/audit-domains-agent-purchase/)
+- [AgentPurchaseStatus](https://apis.io/schemas/audit-domains/audit-domains-agent-purchase-status/)
+- [AgentStatus](https://apis.io/schemas/audit-domains/audit-domains-agent-status/)
 - [Appraisal](https://apis.io/schemas/audit-domains/audit-domains-appraisal/)
+- [CardAgentPay](https://apis.io/schemas/audit-domains/audit-domains-card-agent-pay/)
+- [CardCheckout](https://apis.io/schemas/audit-domains/audit-domains-card-checkout/)
 - [Comp](https://apis.io/schemas/audit-domains/audit-domains-comp/)
+- [Resolve](https://apis.io/schemas/audit-domains/audit-domains-resolve/)
 - [SaleRecord](https://apis.io/schemas/audit-domains/audit-domains-sale-record/)
 
 #### JSON-LD (1)
@@ -114,15 +127,21 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Audit Domains Authentication](https://apis.io/security/audit-domains/audit-domains-authentication/)
-- [Audit Domains Domain Security](https://apis.io/security/audit-domains/audit-domains-domain-security/)
-- [Audit Domains Vulnerability Disclosure](https://apis.io/security/audit-domains/audit-domains-vulnerability-disclosure/)
+- [audit.domains Authentication](https://apis.io/security/audit-domains/audit-domains-authentication/)
+- [audit.domains Domain Security](https://apis.io/security/audit-domains/audit-domains-domain-security/)
+- [audit.domains Vulnerability Disclosure](https://apis.io/security/audit-domains/audit-domains-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Audit Domains Scopes](https://apis.io/scopes/audit-domains/audit-domains-scopes/)
+- [audit.domains Scopes](https://apis.io/scopes/audit-domains/audit-domains-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [audit.domains Plans Pricing](https://apis.io/plans/audit-domains/audit-domains-plans-pricing/)
 
 ## Where to find this API
 
@@ -143,23 +162,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 59.9** — strong · rubric 0.26.0 · scored 2026-11-02
+**Kin Score 60.9** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 60.1 |
-| Contract governance | 79.1 |
-| Operational transparency | 26.3 |
+| Discoverability | 90.0 |
+| Contract quality | 69.1 |
+| Contract governance | 22.0 |
+| Operational transparency | 23.8 |
 | Developer ergonomics | 63.6 |
-| Access clarity | 44.7 |
+| Access clarity | 65.5 |
 
-**Agent readiness 52.9** — agent-ready (gated down from agent-native)
+**Agent readiness 48.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
@@ -170,7 +189,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | unknown |
 | Well Known Catalog | yes |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | conformant |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -180,6 +199,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
 
