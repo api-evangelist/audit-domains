@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-audit.domains provides professional domain valuation and portfolio intelligence services. It offers sales‑calibrated appraisals, bulk appraisal, portfolio audit, domain analytics, and a certified accuracy model backed by a public methodology. Users can obtain single‑report certificates, explore market intelligence, and integrate the service via a documented API with OpenAPI specifications.
+audit.domains provides professional domain valuation and portfolio intelligence services. It offers sales‑calibrated appraisals, bulk appraisal, portfolio audit, domain analytics, and a certified accuracy model backed by a public methodology. Users can obtain single‑report certificates, explore market intelligence, and integrate the service via a documented API with OpenAPI specifications. The platform also supports automated batch processing, detailed historical price trends, and customizable reporting for businesses and investors seeking data‑driven decisions about domain assets.
 
 **Areas:** Domain · Valuation · Analytics · Portfolio · Domain Appraisal · Marketplace · Valuation Tools · Verifiable Certificates
 
@@ -77,19 +77,13 @@ Everything profiled for audit.domains is published on APIs.io rather than in thi
 - [audit.domains Account API](https://apis.io/apis/audit-domains/audit-domains-account-api/) — Key usage and allowance
 - [audit.domains Appraisals API](https://apis.io/apis/audit-domains/audit-domains-appraisals-api/) — Deterministic valuations and comparable sales for one domain
 - [audit.domains Bulk API](https://apis.io/apis/audit-domains/audit-domains-bulk-api/) — Multi-domain appraisal with reserve-then-settle metering
-- [audit.domains Machine API](https://apis.io/apis/audit-domains/audit-domains-machine-api/) — The machine API from audit.domains — 1 operation(s) for machine.
 - [audit.domains Sales API](https://apis.io/apis/audit-domains/audit-domains-sales-api/) — Recorded domain sales search
 - [audit.domains Domains API](https://apis.io/apis/audit-domains/audit-domains-domains-api/) — The Domains API from audit.domains, for domains.
+- [audit.domains Machine API](https://apis.io/apis/audit-domains/audit-domains-machine-api/) — The machine API from audit.domains — 1 operation(s) for machine.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### MCP servers (1)
-
-Model Context Protocol servers that expose the API to agents.
-
-- [audit-domains-mcp.yml](https://apis.io/servers/audit-domains/audit-domains-mcp-yml/)
 
 #### Agentic access (1)
 
@@ -162,23 +156,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 60.9** — strong · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 66.1** — strong · rubric 0.27.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 90.0 |
-| Contract quality | 69.1 |
-| Contract governance | 22.0 |
-| Operational transparency | 23.8 |
+| Discoverability | 80.0 |
+| Contract quality | 58.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 26.3 |
 | Developer ergonomics | 63.6 |
-| Access clarity | 65.5 |
+| Access clarity | 73.2 |
 
-**Agent readiness 48.9** — agent-ready (gated down from agent-native)
+**Agent readiness 52.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | derived (partial credit) |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
@@ -189,7 +183,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | unknown |
 | Well Known Catalog | yes |
-| Consent Identity | signal |
+| Consent Identity | — |
 | Agent Card | conformant |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -199,10 +193,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
-| Unattended Agent Grants | na |
 
 **Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
 
