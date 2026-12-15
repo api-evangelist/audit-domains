@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-audit.domains provides professional domain valuation and portfolio intelligence services. It offers sales‑calibrated appraisals, bulk appraisal, portfolio audit, domain analytics, and a certified accuracy model backed by a public methodology. Users can obtain single‑report certificates, explore market intelligence, and integrate the service via a documented API with OpenAPI specifications.
+audit.domains provides professional domain valuation and portfolio intelligence services. It offers sales-calibrated appraisals, bulk and batch appraisal, comparable sales, expiring-domain feeds, portfolio audit and a certified accuracy model backed by a public methodology. Its public API is published as OpenAPI 3.1 at /api/openapi.json and /.well-known/openapi.json; paid writes such as appraise and batch-appraisal accept an Idempotency-Key header, and every operation documents its retry safety in an x-idempotency note.
 
 **Areas:** Domain · Valuation · Analytics · Portfolio · Domain Appraisal · Marketplace · Valuation Tools · Verifiable Certificates
 
@@ -72,14 +72,25 @@ audit.domains provides professional domain valuation and portfolio intelligence 
 
 Everything profiled for audit.domains is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/audit-domains/](https://apis.io/providers/audit-domains/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (17)
 
 - [audit.domains Account API](https://apis.io/apis/audit-domains/audit-domains-account-api/) — Key usage and allowance
 - [audit.domains Appraisals API](https://apis.io/apis/audit-domains/audit-domains-appraisals-api/) — Deterministic valuations and comparable sales for one domain
 - [audit.domains Bulk API](https://apis.io/apis/audit-domains/audit-domains-bulk-api/) — Multi-domain appraisal with reserve-then-settle metering
-- [audit.domains Machine API](https://apis.io/apis/audit-domains/audit-domains-machine-api/) — The machine API from audit.domains — 1 operation(s) for machine.
 - [audit.domains Sales API](https://apis.io/apis/audit-domains/audit-domains-sales-api/) — Recorded domain sales search
 - [audit.domains Domains API](https://apis.io/apis/audit-domains/audit-domains-domains-api/) — The Domains API from audit.domains, for domains.
+- [audit.domains Expiring Domains API](https://apis.io/apis/audit-domains/audit-domains-expiring-api/) — Lists domains approaching expiry and domains that have recently expired, with cursor pagination, so buyers and agents can watch the drop market.
+- [audit.domains Cached Appraisal Aggregate API](https://apis.io/apis/audit-domains/audit-domains-cached-appraisal-aggregate-api/) — The Cached Appraisal Aggregate API from audit.domains, for cached appraisal aggregate.
+- [audit.domains Cached Appraisal Embed API](https://apis.io/apis/audit-domains/audit-domains-cached-appraisal-embed-api/) — The Cached Appraisal Embed API from audit.domains, for cached appraisal embed.
+- [audit.domains Certificate Verdict API](https://apis.io/apis/audit-domains/audit-domains-certificate-verdict-api/) — The Certificate Verdict API from audit.domains, for certificate verdict.
+- [audit.domains Comps Embed API](https://apis.io/apis/audit-domains/audit-domains-comps-embed-api/) — The Comps Embed API from audit.domains, for comps embed.
+- [audit.domains Comps Machine Translation API](https://apis.io/apis/audit-domains/audit-domains-comps-machine-translation-api/) — The Comps Machine Translation API from audit.domains, for comps machine translation.
+- [audit.domains Fresh Appraisal Aggregate API](https://apis.io/apis/audit-domains/audit-domains-fresh-appraisal-aggregate-api/) — The Fresh Appraisal Aggregate API from audit.domains, for fresh appraisal aggregate.
+- [audit.domains Fresh Appraisal Translation API](https://apis.io/apis/audit-domains/audit-domains-fresh-appraisal-translation-api/) — The Fresh Appraisal Translation API from audit.domains, for fresh appraisal translation.
+- [audit.domains Machine Inventory Aggregate API](https://apis.io/apis/audit-domains/audit-domains-machine-inventory-aggregate-api/) — The Machine Inventory Aggregate API from audit.domains, for machine inventory aggregate.
+- [audit.domains Preflight Vet API](https://apis.io/apis/audit-domains/audit-domains-preflight-vet-api/) — The Preflight Vet API from audit.domains, for preflight vet.
+- [audit.domains Purchase Readiness API](https://apis.io/apis/audit-domains/audit-domains-purchase-readiness-api/) — The Purchase Readiness API from audit.domains, for purchase readiness.
+- [audit.domains Machine API](https://apis.io/apis/audit-domains/audit-domains-machine-api/) — The machine API from audit.domains, for machine.
 
 ### Published properties
 
@@ -97,7 +108,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [audit.domains Agentic Access](https://apis.io/agentic-access/audit-domains/audit-domains-agentic-access/)
 
-#### JSON Schema (9)
+#### JSON Schema (10)
 
 The data models the API reads and writes.
 
@@ -108,6 +119,7 @@ The data models the API reads and writes.
 - [CardAgentPay](https://apis.io/schemas/audit-domains/audit-domains-card-agent-pay/)
 - [CardCheckout](https://apis.io/schemas/audit-domains/audit-domains-card-checkout/)
 - [Comp](https://apis.io/schemas/audit-domains/audit-domains-comp/)
+- [ExpiringPage](https://apis.io/schemas/audit-domains/audit-domains-expiring-page/)
 - [Resolve](https://apis.io/schemas/audit-domains/audit-domains-resolve/)
 - [SaleRecord](https://apis.io/schemas/audit-domains/audit-domains-sale-record/)
 
